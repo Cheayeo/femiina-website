@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://femiina.femiinashop.workers.dev/sitemap.xml
